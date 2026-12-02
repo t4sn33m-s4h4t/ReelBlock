@@ -6,6 +6,10 @@
 
 ---
 
+## Screenshot
+
+![ReelBlock popup — reels blocked](popup.png)
+
 ## ✨ Features
 
 - **Total block by default** — reels and shorts are fully blocked the moment you install
